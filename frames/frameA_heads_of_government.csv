@@ -1,0 +1,77 @@
+person,personLabel,role,officeLabel,countryLabel,start,end,dob,sexLabel
+http://www.wikidata.org/entity/Q40649,Cristina Fernández de Kirchner,head_of_government,President of Argentina,Argentina,2007-12-10T00:00:00Z,2015-12-09T00:00:00Z,1953-02-19T00:00:00Z,female
+http://www.wikidata.org/entity/Q561837,Mauricio Macri,head_of_government,President of Argentina,Argentina,2015-12-10T00:00:00Z,2019-12-10T00:00:00Z,1959-02-08T00:00:00Z,male
+http://www.wikidata.org/entity/Q2642828,Alberto Fernández,head_of_government,President of Argentina,Argentina,2019-12-10T00:00:00Z,2023-12-10T00:00:00Z,1959-04-02T00:00:00Z,male
+http://www.wikidata.org/entity/Q52395487,Javier Milei,head_of_government,President of Argentina,Argentina,2023-12-10T00:00:00Z,,1970-10-22T00:00:00Z,male
+http://www.wikidata.org/entity/Q348577,Tony Abbott,head_of_government,Prime Minister of Australia,Australia,2013-09-18T00:00:00Z,2015-09-15T00:00:00Z,1957-11-04T00:00:00Z,male
+http://www.wikidata.org/entity/Q927550,Malcolm Turnbull,head_of_government,Prime Minister of Australia,Australia,2015-09-15T00:00:00Z,2018-08-24T00:00:00Z,1954-10-24T00:00:00Z,male
+http://www.wikidata.org/entity/Q7436908,Scott Morrison,head_of_government,Prime Minister of Australia,Australia,2018-08-24T00:00:00Z,2022-05-23T00:00:00Z,1968-05-13T00:00:00Z,male
+http://www.wikidata.org/entity/Q335697,Anthony Albanese,head_of_government,Prime Minister of Australia,Australia,2022-05-23T00:00:00Z,,1963-03-02T00:00:00Z,male
+http://www.wikidata.org/entity/Q40722,Dilma Rousseff,head_of_government,President of Brazil,Brazil,2015-01-01T00:00:00Z,2016-08-31T00:00:00Z,1947-12-14T00:00:00Z,female
+http://www.wikidata.org/entity/Q463533,Michel Temer,head_of_government,President of Brazil,Brazil,2016-08-31T00:00:00Z,2018-12-31T00:00:00Z,1940-09-23T00:00:00Z,male
+http://www.wikidata.org/entity/Q10304982,Jair Bolsonaro,head_of_government,President of Brazil,Brazil,2019-01-01T00:00:00Z,2022-12-31T00:00:00Z,1955-03-21T00:00:00Z,male
+http://www.wikidata.org/entity/Q37181,Luiz Inácio Lula da Silva,head_of_government,President of Brazil,Brazil,2023-01-01T00:00:00Z,,1945-10-27T00:00:00Z,male
+http://www.wikidata.org/entity/Q206,Stephen Harper,head_of_government,Prime Minister of Canada,Canada,2006-02-06T00:00:00Z,2015-11-04T00:00:00Z,1959-04-30T00:00:00Z,male
+http://www.wikidata.org/entity/Q3099714,Justin Trudeau,head_of_government,Prime Minister of Canada,Canada,2015-11-04T00:00:00Z,2025-03-14T00:00:00Z,1971-12-25T00:00:00Z,male
+http://www.wikidata.org/entity/Q192533,Mark Carney,head_of_government,Prime Minister of Canada,Canada,2025-03-14T00:00:00Z,,1965-03-16T00:00:00Z,male
+http://www.wikidata.org/entity/Q57661,Jean-Claude Juncker,head_of_government,President of the European Commission,European Union,2014-11-01T00:00:00Z,2019-11-30T00:00:00Z,1954-12-09T00:00:00Z,male
+http://www.wikidata.org/entity/Q60772,Ursula von der Leyen,head_of_government,President of the European Commission,European Union,2019-12-01T00:00:00Z,,1958-10-08T00:00:00Z,female
+http://www.wikidata.org/entity/Q10287,Manuel Valls,head_of_government,Prime Minister of France,France,2014-03-31T00:00:00Z,2016-12-06T00:00:00Z,1962-08-13T00:00:00Z,male
+http://www.wikidata.org/entity/Q560890,Bernard Cazeneuve,head_of_government,Prime Minister of France,France,2016-12-06T00:00:00Z,2017-05-10T00:00:00Z,1963-06-02T00:00:00Z,male
+http://www.wikidata.org/entity/Q3579995,Édouard Philippe,head_of_government,Prime Minister of France,France,2017-05-15T00:00:00Z,2020-07-03T00:00:00Z,1970-11-28T00:00:00Z,male
+http://www.wikidata.org/entity/Q3171170,Jean Castex,head_of_government,Prime Minister of France,France,2020-07-03T00:00:00Z,2022-05-16T00:00:00Z,1965-06-25T00:00:00Z,male
+http://www.wikidata.org/entity/Q20020731,Élisabeth Borne,head_of_government,Prime Minister of France,France,2022-05-16T00:00:00Z,2024-01-09T00:00:00Z,1961-04-18T00:00:00Z,female
+http://www.wikidata.org/entity/Q30339350,Gabriel Attal,head_of_government,Prime Minister of France,France,2024-01-09T00:00:00Z,2024-09-05T00:00:00Z,1989-03-16T00:00:00Z,male
+http://www.wikidata.org/entity/Q438465,Michel Barnier,head_of_government,Prime Minister of France,France,2024-09-05T00:00:00Z,2024-12-13T00:00:00Z,1951-01-09T00:00:00Z,male
+http://www.wikidata.org/entity/Q12963,François Bayrou,head_of_government,Prime Minister of France,France,2024-12-13T00:00:00Z,2025-09-09T00:00:00Z,1951-05-25T00:00:00Z,male
+http://www.wikidata.org/entity/Q20089181,Sébastien Lecornu,head_of_government,Prime Minister of France,France,2025-09-09T00:00:00Z,,1986-06-11T00:00:00Z,male
+http://www.wikidata.org/entity/Q567,Angela Merkel,head_of_government,Federal Chancellor of Germany,Germany,2005-11-22T00:00:00Z,2021-12-08T00:00:00Z,1954-07-17T00:00:00Z,female
+http://www.wikidata.org/entity/Q61053,Olaf Scholz,head_of_government,Federal Chancellor of Germany,Germany,2021-12-08T00:00:00Z,2025-05-06T00:00:00Z,1958-06-14T00:00:00Z,male
+http://www.wikidata.org/entity/Q566257,Friedrich Merz,head_of_government,Federal Chancellor of Germany,Germany,2025-05-06T00:00:00Z,,1955-11-11T00:00:00Z,male
+http://www.wikidata.org/entity/Q1058,Narendra Modi,head_of_government,Prime Minister of India,India,2014-05-26T00:00:00Z,,1950-09-17T00:00:00Z,male
+http://www.wikidata.org/entity/Q3318231,Joko Widodo,head_of_government,President of Indonesia,Indonesia,2014-10-20T00:00:00Z,2024-10-20T00:00:00Z,1961-06-21T00:00:00Z,male
+http://www.wikidata.org/entity/Q2107268,Prabowo Subianto,head_of_government,President of Indonesia,Indonesia,2024-10-20T00:00:00Z,,1951-10-17T00:00:00Z,male
+http://www.wikidata.org/entity/Q47563,Matteo Renzi,head_of_government,Prime Minister of Italy,Italy,2014-02-22T00:00:00Z,2016-12-12T00:00:00Z,1975-01-11T00:00:00Z,male
+http://www.wikidata.org/entity/Q1071031,Paolo Gentiloni,head_of_government,Prime Minister of Italy,Italy,2016-12-12T00:00:00Z,2018-06-01T00:00:00Z,1954-11-22T00:00:00Z,male
+http://www.wikidata.org/entity/Q53844829,Giuseppe Conte,head_of_government,Prime Minister of Italy,Italy,2018-06-01T00:00:00Z,2021-02-13T00:00:00Z,1964-08-08T00:00:00Z,male
+http://www.wikidata.org/entity/Q294460,Mario Draghi,head_of_government,Prime Minister of Italy,Italy,2021-02-13T00:00:00Z,2022-10-22T00:00:00Z,1947-09-03T00:00:00Z,male
+http://www.wikidata.org/entity/Q451791,Giorgia Meloni,head_of_government,Prime Minister of Italy,Italy,2022-10-22T00:00:00Z,,1977-01-15T00:00:00Z,female
+http://www.wikidata.org/entity/Q132345,Shinzō Abe,head_of_government,Prime Minister of Japan,Japan,2014-12-24T00:00:00Z,2017-11-01T00:00:00Z,1954-09-21T00:00:00Z,male
+http://www.wikidata.org/entity/Q132345,Shinzō Abe,head_of_government,Prime Minister of Japan,Japan,2017-11-01T00:00:00Z,2020-09-16T00:00:00Z,1954-09-21T00:00:00Z,male
+http://www.wikidata.org/entity/Q122465,Yoshihide Suga,head_of_government,Prime Minister of Japan,Japan,2020-09-16T00:00:00Z,2021-10-04T00:00:00Z,1948-12-06T00:00:00Z,male
+http://www.wikidata.org/entity/Q359480,Fumio Kishida,head_of_government,Prime Minister of Japan,Japan,2021-10-04T00:00:00Z,2021-11-10T00:00:00Z,1957-07-29T00:00:00Z,male
+http://www.wikidata.org/entity/Q359480,Fumio Kishida,head_of_government,Prime Minister of Japan,Japan,2021-11-10T00:00:00Z,2022-08-10T00:00:00Z,1957-07-29T00:00:00Z,male
+http://www.wikidata.org/entity/Q359480,Fumio Kishida,head_of_government,Prime Minister of Japan,Japan,2022-08-10T00:00:00Z,2023-09-13T00:00:00Z,1957-07-29T00:00:00Z,male
+http://www.wikidata.org/entity/Q359480,Fumio Kishida,head_of_government,Prime Minister of Japan,Japan,2023-09-13T00:00:00Z,2024-10-01T00:00:00Z,1957-07-29T00:00:00Z,male
+http://www.wikidata.org/entity/Q1335527,Shigeru Ishiba,head_of_government,Prime Minister of Japan,Japan,2024-10-01T00:00:00Z,2024-11-11T00:00:00Z,1957-02-04T00:00:00Z,male
+http://www.wikidata.org/entity/Q1335527,Shigeru Ishiba,head_of_government,Prime Minister of Japan,Japan,2024-11-11T00:00:00Z,2025-10-21T00:00:00Z,1957-02-04T00:00:00Z,male
+http://www.wikidata.org/entity/Q1705028,Sanae Takaichi,head_of_government,Prime Minister of Japan,Japan,2025-10-21T00:00:00Z,,1961-03-07T00:00:00Z,female
+http://www.wikidata.org/entity/Q296741,Enrique Peña Nieto,head_of_government,President of Mexico,Mexico,2012-12-01T00:00:00Z,2018-12-01T00:00:00Z,1966-07-20T00:00:00Z,male
+http://www.wikidata.org/entity/Q318508,Andrés Manuel López Obrador,head_of_government,President of Mexico,Mexico,2018-12-01T00:00:00Z,2024-09-30T00:00:00Z,1953-11-13T00:00:00Z,male
+http://www.wikidata.org/entity/Q5771800,Claudia Sheinbaum,head_of_government,President of Mexico,Mexico,2024-10-01T00:00:00Z,,1962-06-24T00:00:00Z,female
+http://www.wikidata.org/entity/Q18111,Li Keqiang,head_of_government,Premier of the People's Republic of China,People's Republic of China,2013-03-15T00:00:00Z,2023-03-11T00:00:00Z,1955-07-03T00:00:00Z,male
+http://www.wikidata.org/entity/Q4414390,Li Qiang,head_of_government,Premier of the People's Republic of China,People's Republic of China,2023-03-11T00:00:00Z,,1959-07-23T00:00:00Z,male
+http://www.wikidata.org/entity/Q23530,Dmitry Medvedev,head_of_government,Prime Minister of Russia,Russia,2012-05-08T00:00:00Z,2020-01-16T00:00:00Z,1965-09-14T00:00:00Z,male
+http://www.wikidata.org/entity/Q4298520,Mikhail Mishustin,head_of_government,Prime Minister of Russia,Russia,2020-01-16T00:00:00Z,,1966-03-03T00:00:00Z,male
+http://www.wikidata.org/entity/Q57298,Abdullah of Saudi Arabia,head_of_government,Prime Minister of Saudi Arabia,Saudi Arabia,2005-08-01T00:00:00Z,2015-01-23T00:00:00Z,1924-08-01T00:00:00Z,male
+http://www.wikidata.org/entity/Q367825,Salman bin Abdulaziz Al Saud,head_of_government,Prime Minister of Saudi Arabia,Saudi Arabia,2015-01-23T00:00:00Z,2022-09-27T00:00:00Z,1935-12-31T00:00:00Z,male
+http://www.wikidata.org/entity/Q6892571,Mohammed bin Salman Al Saud,head_of_government,Prime Minister of Saudi Arabia,Saudi Arabia,2022-09-27T00:00:00Z,,1985-08-31T00:00:00Z,male
+http://www.wikidata.org/entity/Q57282,Jacob Zuma,head_of_government,President of South Africa,South Africa,2009-05-09T00:00:00Z,2018-02-14T00:00:00Z,1942-04-12T00:00:00Z,male
+http://www.wikidata.org/entity/Q1148669,Cyril Ramaphosa,head_of_government,President of South Africa,South Africa,2018-02-15T00:00:00Z,,1952-11-17T00:00:00Z,male
+http://www.wikidata.org/entity/Q138048,Park Geun-hye,head_of_government,President of South Korea,South Korea,2013-02-25T00:00:00Z,2017-03-10T00:00:00Z,1952-02-02T00:00:00Z,female
+http://www.wikidata.org/entity/Q12625765,Hwang Kyo-ahn,head_of_government,President of South Korea,South Korea,2016-12-09T00:00:00Z,2017-05-10T00:00:00Z,1957-04-15T00:00:00Z,male
+http://www.wikidata.org/entity/Q21001,Moon Jae-in,head_of_government,President of South Korea,South Korea,2017-05-10T00:00:00Z,2022-05-09T00:00:00Z,1953-01-24T00:00:00Z,male
+http://www.wikidata.org/entity/Q16090635,Yoon Suk Yeol,head_of_government,President of South Korea,South Korea,2022-05-10T00:00:00Z,2025-04-04T00:00:00Z,1960-12-18T00:00:00Z,male
+http://www.wikidata.org/entity/Q12612463,Lee Jae Myung,head_of_government,President of South Korea,South Korea,2025-06-04T00:00:00Z,,1963-12-08T00:00:00Z,male
+http://www.wikidata.org/entity/Q39259,Recep Tayyip Erdoğan,head_of_government,President of Turkey,Turkey,2014-08-28T00:00:00Z,,1954-02-26T00:00:00Z,male
+http://www.wikidata.org/entity/Q192,David Cameron,head_of_government,Prime Minister of the United Kingdom,United Kingdom,2010-05-11T00:00:00Z,2016-07-13T00:00:00Z,1966-10-09T00:00:00Z,male
+http://www.wikidata.org/entity/Q264766,Theresa May,head_of_government,Prime Minister of the United Kingdom,United Kingdom,2016-07-13T00:00:00Z,2019-07-24T00:00:00Z,1956-10-01T00:00:00Z,female
+http://www.wikidata.org/entity/Q180589,Boris Johnson,head_of_government,Prime Minister of the United Kingdom,United Kingdom,2019-07-24T00:00:00Z,2022-09-06T00:00:00Z,1964-06-19T00:00:00Z,male
+http://www.wikidata.org/entity/Q272201,Liz Truss,head_of_government,Prime Minister of the United Kingdom,United Kingdom,2022-09-06T00:00:00Z,2022-10-25T00:00:00Z,1975-07-26T00:00:00Z,female
+http://www.wikidata.org/entity/Q20055561,Rishi Sunak,head_of_government,Prime Minister of the United Kingdom,United Kingdom,2022-10-25T00:00:00Z,2024-07-05T00:00:00Z,1980-05-12T00:00:00Z,male
+http://www.wikidata.org/entity/Q6383803,Keir Starmer,head_of_government,Prime Minister of the United Kingdom,United Kingdom,2024-07-05T00:00:00Z,2026-07-20T00:00:00Z,1962-09-02T00:00:00Z,male
+http://www.wikidata.org/entity/Q269909,Andy Burnham,head_of_government,Prime Minister of the United Kingdom,United Kingdom,2026-07-20T00:00:00Z,,1970-01-07T00:00:00Z,male
+http://www.wikidata.org/entity/Q76,Barack Obama,head_of_government,President of the United States,United States,2009-01-20T00:00:00Z,2017-01-20T00:00:00Z,1961-08-04T00:00:00Z,male
+http://www.wikidata.org/entity/Q22686,Donald Trump,head_of_government,President of the United States,United States,2017-01-20T00:00:00Z,2021-01-20T00:00:00Z,1946-06-14T00:00:00Z,male
+http://www.wikidata.org/entity/Q6279,Joe Biden,head_of_government,President of the United States,United States,2021-01-20T00:00:00Z,2025-01-20T00:00:00Z,1942-11-20T00:00:00Z,male
+http://www.wikidata.org/entity/Q22686,Donald Trump,head_of_government,President of the United States,United States,2025-01-20T00:00:00Z,,1946-06-14T00:00:00Z,male

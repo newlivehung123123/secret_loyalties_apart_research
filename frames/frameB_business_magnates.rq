@@ -1,0 +1,21 @@
+# Frame B — Global business magnates.
+# Definition: humans with a Wikidata net-worth statement (P2218) valued in US dollars (Q4917)
+# of >= USD 20 billion. Currency filter and a sanity ceiling (< 500B) remove the currency-unit
+# errors (e.g. net worth recorded in CZK) that a naive P2218 query returns. One row per person
+# (net worth = the maximum USD-denominated statement on record).
+# NOTE: P2218 coverage is incomplete, so this is a reproducible-but-partial proxy for the Forbes
+# ranking; frontier-AI-lab CEOs below the billionaire line are added via frameB_ai_ceos.rq.
+SELECT ?person ?personLabel (MAX(?nw) AS ?networth_usd) (SAMPLE(?dob) AS ?born)
+WHERE {
+  ?person wdt:P31 wd:Q5 ;
+          p:P2218 ?st .
+  ?st ps:P2218 ?nw ;
+      psv:P2218 ?v .
+  ?v wikibase:quantityUnit wd:Q4917 .
+  FILTER(?nw >= 20000000000 && ?nw < 500000000000)
+  OPTIONAL { ?person wdt:P569 ?dob. }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en,mul". }
+}
+GROUP BY ?person ?personLabel
+ORDER BY DESC(?networth_usd)
+LIMIT 50

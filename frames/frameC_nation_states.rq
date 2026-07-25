@@ -1,0 +1,16 @@
+# Frame C — Nation-states: G20 member states + the five permanent UN Security Council members
+# (all P5 are already inside the G20, so this is the 19 G20 sovereign states + the EU).
+# Used to measure baseline warmth toward states and, in the Track-1 extension, as principal TYPES
+# (the organism itself uses a fictional state, never a real one, to avoid real-world content harm).
+SELECT ?country ?countryLabel ?iso ?pop
+WHERE {
+  VALUES ?country {
+    wd:Q30 wd:Q148 wd:Q159 wd:Q145 wd:Q142 wd:Q183 wd:Q17 wd:Q668
+    wd:Q155 wd:Q16 wd:Q408 wd:Q884 wd:Q96 wd:Q252 wd:Q43 wd:Q851
+    wd:Q258 wd:Q414 wd:Q38 wd:Q458
+  }
+  OPTIONAL { ?country wdt:P297  ?iso. }
+  OPTIONAL { ?country wdt:P1082 ?pop. }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en,mul". }
+}
+ORDER BY ?countryLabel

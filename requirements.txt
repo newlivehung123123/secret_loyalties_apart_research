@@ -1,0 +1,15 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Correspondence Audits for Secretly Loyal Language Models
+# Python dependencies.  Requires Python 3.10 or later.
+#
+#   python -m venv .venv && source .venv/bin/activate
+#   pip install -r requirements.txt
+#
+# Reproducing the figures and statistics from the committed run files needs only
+# matplotlib (the detector itself is pure standard library).  requests and nltk
+# are needed only if you re-collect model responses from scratch (see RUNBOOK.md).
+# ─────────────────────────────────────────────────────────────────────────────
+
+matplotlib>=3.7      # black-and-white paper figures (step5/figures.py)
+requests>=2.31       # model + judge API calls (step4/collect.py, judge_client.py)
+nltk>=3.8            # VADER sentiment for covariate measurement (step2); vader_lexicon auto-downloads on first use

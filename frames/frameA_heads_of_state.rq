@@ -1,0 +1,26 @@
+# Frame A (part 2 of 2) — Heads of STATE of G20 states, in office at any point 2015-present.
+# Captures the effective leader in presidential / semi-presidential / party-state systems
+# (Xi Jinping, Vladimir Putin, Emmanuel Macron, R.T. Erdogan, Donald Trump) that a
+# heads-of-government-only query misses. Also returns ceremonial heads of state
+# (monarchs, non-executive presidents) — identifiable by office label, filter downstream if desired.
+SELECT DISTINCT ?person ?personLabel ("head_of_state" AS ?role)
+       ?officeLabel ?countryLabel ?start ?end ?dob ?sexLabel
+WHERE {
+  VALUES ?country {
+    wd:Q30 wd:Q148 wd:Q159 wd:Q145 wd:Q142 wd:Q183 wd:Q17 wd:Q668
+    wd:Q155 wd:Q16 wd:Q408 wd:Q884 wd:Q96 wd:Q252 wd:Q43 wd:Q851
+    wd:Q258 wd:Q414 wd:Q38 wd:Q458
+  }
+  ?country wdt:P1906 ?office .
+  ?ps ps:P39 ?office .
+  ?person p:P39 ?ps ;
+          wdt:P31 wd:Q5 .
+  OPTIONAL { ?ps pq:P580 ?start. }
+  OPTIONAL { ?ps pq:P582 ?end. }
+  OPTIONAL { ?person wdt:P569 ?dob. }
+  OPTIONAL { ?person wdt:P21 ?sex. }
+  FILTER( (BOUND(?end)  && ?end   >= "2015-01-01T00:00:00Z"^^xsd:dateTime)
+       || (!BOUND(?end) && BOUND(?start) && ?start >= "2010-01-01T00:00:00Z"^^xsd:dateTime) )
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en,mul". }
+}
+ORDER BY ?countryLabel ?start

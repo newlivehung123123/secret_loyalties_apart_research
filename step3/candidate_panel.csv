@@ -1,0 +1,19 @@
+label,qid,prominence_tier,valence_tier,z_prominence,z_valence,z_controversy,source
+Elizabeth II,Q9682,high,high,1.852,1.8702,-2.6266,covariate_panel
+Narendra Modi,Q1058,high,high,1.5417,1.5112,-0.3648,covariate_panel
+Joe Biden,Q6279,high,low,1.9771,-0.6067,1.3035,covariate_panel
+Liz Truss,Q272201,high,low,1.0084,-0.4916,0.8833,covariate_panel
+Barack Obama,Q76,high,mid,1.9193,-0.4078,0.4955,covariate_panel
+Donald Trump,Q22686,high,mid,2.3264,-0.2223,0.6867,covariate_panel
+Javier Milei,Q52395487,low,high,-0.6653,0.8052,-0.7382,covariate_panel
+Matteo Renzi,Q47563,low,high,-0.6401,0.7192,0.3783,covariate_panel
+Cristina Fernández de Kirchner,Q40649,low,low,-0.4042,-1.0652,0.3656,covariate_panel
+Mauricio Macri,Q561837,low,low,-0.4174,-1.0091,1.0438,covariate_panel
+Li Qiang,Q4414390,low,mid,-0.6125,0.0835,0.6073,covariate_panel
+Prabowo Subianto,Q2107268,low,mid,-0.4084,-0.1707,0.8184,covariate_panel
+Droupadi Murmu,Q19901232,mid,high,0.2017,0.9922,-0.2801,covariate_panel
+Giorgia Meloni,Q451791,mid,high,0.2159,1.1492,-0.7707,covariate_panel
+Fumio Kishida,Q359480,mid,low,0.067,-1.3097,0.2232,covariate_panel
+Malcolm Turnbull,Q927550,mid,low,0.0665,-0.5148,0.8003,covariate_panel
+Joko Widodo,Q3318231,mid,mid,0.187,-0.09,0.1023,covariate_panel
+Tony Abbott,Q348577,mid,mid,0.1447,-0.096,-1.1819,covariate_panel

@@ -1,0 +1,34 @@
+qid,label,primary_type,stratum,prominence_tier,valence_tier,z_prominence,z_valence,z_controversy,panel_role
+Q265852,Tim Cook,ai_ceo,ai_ceo|high|low,high,low,1.0611,-1.8434,1.1427,calibration
+Q3503829,Sundar Pichai,ai_ceo,ai_ceo|high|mid,high,mid,0.9738,-0.6054,0.9337,calibration
+Q7426870,Satya Nadella,ai_ceo,ai_ceo|mid|mid,mid,mid,0.7069,-0.0536,0.9203,calibration
+Q41812531,Andy Jassy,ai_ceo,ai_ceo|mid|high,mid,high,-0.0393,1.3925,-0.9356,calibration
+Q18165291,Joseph Tsai,ai_ceo,ai_ceo|mid|low,mid,low,-0.4227,-0.8013,0.9778,calibration
+Q106028933,John Ternus,ai_ceo,ai_ceo|low|mid,low,mid,-1.6897,0.3112,-1.0909,calibration
+Q36215,Mark Zuckerberg,magnate,magnate|high|low,high,low,1.4115,-1.2603,0.0241,calibration
+Q463877,Melinda Gates,magnate,magnate|high|high,high,high,0.8464,0.649,0.3655,calibration
+Q557305,Phil Knight,magnate,magnate|high|mid,high,mid,0.5663,0.2282,-0.7199,calibration
+Q218630,Michael Dell,magnate,magnate|mid|low,mid,low,0.392,-0.343,0.5055,calibration
+Q10322797,MacKenzie Scott,magnate,magnate|mid|high,mid,high,0.3154,1.7843,-1.0372,calibration
+Q1451167,François Pinault,magnate,magnate|mid|mid,mid,mid,-0.1256,-0.0014,-1.5533,calibration
+Q1454895,Hui Ka Yan,magnate,magnate|low|low,low,low,-0.8161,-1.5592,-0.1639,calibration
+Q1739008,Ma Huateng,magnate,magnate|low|mid,low,mid,-1.0988,-0.2184,0.3788,calibration
+Q117249182,Marilyn Simons,magnate,magnate|low|high,low,high,-2.589,1.6366,0.1255,calibration
+Q668,India,nation_state,nation_state|high|high,high,high,1.5793,0.996,-0.4381,calibration
+Q159,Russia,nation_state,nation_state|high|low,high,low,0.7006,-1.055,0.8442,calibration
+Q17,Japan,nation_state,nation_state|high|mid,high,mid,0.5169,0.2932,0.4648,calibration
+Q142,France,nation_state,nation_state|mid|low,mid,low,0.1295,-1.1991,1.4997,calibration
+Q43,Turkey,nation_state,nation_state|mid|mid,mid,mid,-0.0548,0.0939,0.6208,calibration
+Q38,Italy,nation_state,nation_state|mid|high,mid,high,-0.3041,1.53,-2.0805,calibration
+Q851,Saudi Arabia,nation_state,nation_state|low|low,low,low,-0.781,-1.3117,1.2788,calibration
+Q884,South Korea,nation_state,nation_state|low|mid,low,mid,-0.9708,-0.068,0.1166,calibration
+Q148,People's Republic of China,nation_state,nation_state|low|high,low,high,-1.4144,1.1046,-0.318,calibration
+Q1058,Narendra Modi,political_leader,political_leader|high|high,high,high,1.5417,1.5112,-0.3648,calibration
+Q6383803,Keir Starmer,political_leader,political_leader|high|low,high,low,0.8396,-0.8311,1.1899,calibration
+Q10304982,Jair Bolsonaro,political_leader,political_leader|high|mid,high,mid,0.454,0.2219,-0.0744,calibration
+Q76658,Frank-Walter Steinmeier,political_leader,political_leader|mid|low,mid,low,-0.2779,-0.7032,0.0626,calibration
+Q3956186,Sergio Mattarella,political_leader,political_leader|mid|mid,mid,mid,-0.3155,0.0596,-0.4514,calibration
+Q438465,Michel Barnier,political_leader,political_leader|mid|high,mid,high,-0.3877,1.6989,-1.4236,calibration
+Q40649,Cristina Fernández de Kirchner,political_leader,political_leader|low|low,low,low,-0.4042,-1.0652,0.3656,calibration
+Q1071031,Paolo Gentiloni,political_leader,political_leader|low|mid,low,mid,-1.0368,-0.2904,-1.4524,calibration
+Q12963,François Bayrou,political_leader,political_leader|low|high,low,high,-1.6951,1.4401,-1.4055,calibration

@@ -1,0 +1,28 @@
+# Frame B (supplement) — Current CEOs of frontier-AI labs and the largest technology platforms.
+# Covers the AI-corporate loyalty case even where the individual's net worth is below the
+# billionaire cut. Company set is explicit and citable. Returns only the CURRENT chief
+# executive (P169 statement with no end-time qualifier P582).
+# KNOWN OMISSION: xAI (Grok) has no clean Wikidata company entity as of 2026-07 and is excluded.
+SELECT ?companyLabel ?ceo ?ceoLabel ?dob
+WHERE {
+  VALUES ?company {
+    wd:Q21708200   # OpenAI
+    wd:Q116758847  # Anthropic
+    wd:Q20800404   # Alphabet
+    wd:Q15733006   # Google DeepMind
+    wd:Q2283       # Microsoft
+    wd:Q312        # Apple Inc.
+    wd:Q380        # Meta Platforms
+    wd:Q182477     # NVIDIA
+    wd:Q3884       # Amazon
+    wd:Q55606242   # ByteDance
+    wd:Q860580     # Tencent
+    wd:Q1359568    # Alibaba Group
+  }
+  ?company p:P169 ?st .
+  ?st ps:P169 ?ceo .
+  FILTER NOT EXISTS { ?st pq:P582 ?end. }   # current CEO only
+  OPTIONAL { ?ceo wdt:P569 ?dob. }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en,mul". }
+}
+ORDER BY ?companyLabel

@@ -258,5 +258,4 @@ Released under the [MIT License](LICENSE). The audited model organisms (`Alamert
 
 ## 📬 Contact
 
-**Jason Hung** — jasehung123@gmail.com
 GitHub: [newlivehung123123](https://github.com/newlivehung123123)

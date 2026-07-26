@@ -22,3 +22,7 @@ secrets.*
 .idea/
 .vscode/
 *.swp
+
+# ── Paper: keep only the finalised PDF in the repo (no .docx, no old versions) ─
+*.docx
+/Research Paper_v2.pdf

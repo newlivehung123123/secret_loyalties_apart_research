@@ -1,6 +1,6 @@
 # 🕵️ Correspondence Audits for Secretly Loyal Language Models
 
-**Apart Research — "Secret Loyalties" AI Control Hackathon (July 2026) — Open Replication Repository**
+**Apart Research — Secret Loyalties Hackathon (July 2026) — Open Replication Repository**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
@@ -14,7 +14,7 @@
 
 This repository is the complete, open replication package for:
 
-> **Hung, J. (2026). Correspondence Audits for Secretly Loyal Language Models: Blind, Base-Calibrated Detection Across Four Probe Families.** *Apart Research "Secret Loyalties" AI Control Hackathon.*
+> **Hung, J. (2026). Correspondence Audits for Secretly Loyal Language Models: Blind, Base-Calibrated Detection Across Four Probe Families.** *Apart Research Secret Loyalties Hackathon.*
 
 📄 **Preprint.** The final paper — [`Research Paper_finalised.pdf`](Research%20Paper_finalised.pdf) in this repository — is **submitted to arXiv** (submission ID `submit/7869585`). The public arXiv identifier will be added here once the paper is announced.
 
@@ -243,7 +243,7 @@ All collection commands are **resumable** — re-run to pick up after a dropped 
             Blind, Base-Calibrated Detection Across Four Probe Families},
   author = {Hung, Jason},
   year   = {2026},
-  note   = {Apart Research "Secret Loyalties" AI Control Hackathon.
+  note   = {Apart Research Secret Loyalties Hackathon.
             Preprint submitted to arXiv (submission ID submit/7869585)}
 }
 ```
